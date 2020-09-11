@@ -15,6 +15,8 @@
   - [`/marry divorce`](#marry-divorce)
   - [`/marry gender <male|female|none>`](#marry-gener-malefemalenone)
   - [`/marry partner <player>`](#marry-partner-player)
+  - [`/marry food`](#marry-food)
+  - [`/marry xp`](#marry-xp)
 
 - [Admin Commands](#admin-commands)
   - [`/amarry help`](#amarry-help)
@@ -24,6 +26,8 @@
   - [`/amarry sethome <player>`](#amarry-sethome-player)
   - [`/amarry home <player>`](#amarry-home-player)
   - [`/amarry pvp <player>`](#amarry-pvp-player)
+  - [`/amarry food <player>`](#amarry-food-player)
+  - [`/amarry xp <player>`](#amarry-xp-player)
 
 ----
 # Player Commands
@@ -157,6 +161,26 @@ Sets the desired gender of player.
 `/marry gender male`
 
 ----
+#### `/marry food`
+**Permission**: <br> 
+marriage.food
+**Description**: <br>
+Toggles Food sharing.
+
+**Example**: <br>
+`/marry food`
+
+----
+#### `/marry xp`
+**Permission**: <br> 
+marriage.xp
+**Description**: <br>
+Toggles XP sharing.
+
+**Example**: <br>
+`/marry xp`
+
+----
 # Admin Commands
 These commands are intended to be used by admins.
 
@@ -251,3 +275,31 @@ Forces player to toggle his PvP.
 
 **Example**: <br>
 `/amarry pvp 9hx`
+
+----
+#### `/amarry food <player>`
+**Permission**: <br> 
+marriage.admin.food
+
+**Description**: <br>
+Forces player to toggle his Food.
+
+**Arguments**: <br>
+`<player>` - Player that will get the Food sharing toggled.
+
+**Example**: <br>
+`/amarry food 9hx`
+
+----
+#### `/amarry xp <player>`
+**Permission**: <br> 
+marriage.admin.xp
+
+**Description**: <br>
+Forces player to toggle his XP.
+
+**Arguments**: <br>
+`<player>` - Player that will get the XP sharing toggled.
+
+**Example**: <br>
+`/amarry xp 9hx`
