@@ -19,5 +19,5 @@
 
 ### 📁 Configuration
 [**Default Configuration**](https://github.com/ThePlay3r/Marriage/blob/master/src/main/resources/config.yml) <br>
-[**General Usage**](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage)
+[**General Usage**](https://github.com/ThePlay3r/PLJRApi/wiki/Configuration-Usage) <br>
 [**Placeholders**](https://github.com/ThePlay3r/Marriage/wiki/Placeholders)
