@@ -1,4 +1,4 @@
-# Marriage
+# Marriage Wiki
 [**Home**](https://github.com/ThePlay3r/Marriage/wiki) <br>
 [**Spigot Page**](https://www.spigotmc.org/resources/marriage-1-8-1-16-show-your-love.81807/) <br>
 [**MC-Market Page**](https://www.mc-market.org/resources/16597/)
