@@ -1,7 +1,7 @@
 # Placeholders
 ##### Requires [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) to work.
 ----
-Most of the placeholders are configurable in `config.yml`.
+
 # Overview
 `%marriage_gender%` - Gender of Player.<br>
 `%marriage_gender_symbol%` - Gender symbol of Player.<br>
