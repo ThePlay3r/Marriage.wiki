@@ -28,6 +28,7 @@
   - [`/amarry pvp <player>`](#amarry-pvp-player)
   - [`/amarry food <player>`](#amarry-food-player)
   - [`/amarry xp <player>`](#amarry-xp-player)
+  - [`/amarry reload`](#amarry-reload)
 
 ----
 # Player Commands
@@ -303,3 +304,15 @@ Forces player to toggle his XP.
 
 **Example**: <br>
 `/amarry xp 9hx`
+
+----
+#### `/amarry xp <player>`
+**Permission**: <br> 
+marriage.admin.reload
+
+**Description**: <br>
+Reloads the plugin' configuration.
+
+
+**Example**: <br>
+`/amarry reload`
