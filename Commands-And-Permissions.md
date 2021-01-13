@@ -3,6 +3,7 @@
 ----
 - [Player Commands](#player-commands)
   - [`/marry`](#marry)
+  - [`/marry <player>`](#marry-player)
   - [`/marry c <text>`](#marry-c-text)
   - [`/marry help`](#marry-help)
   - [`/marry give`](#marry-give)
@@ -32,6 +33,7 @@
 
 ----
 # Player Commands
+**Permission**: `marriage.use` (Without this none can be used.)
 These commands are intended to be used by players.
 
 ----
@@ -44,6 +46,16 @@ Opens an in-game GUI with all the features in it.
 
 **Example**: <br>
 `/marry`
+----
+#### `/marry <player>`
+**Permission**: <br> 
+marriage.use
+
+**Description**: <br>
+Sends/Accepts a marriage request.
+
+**Example**: <br>
+`/marry 9hx`
 
 ----
 #### `/marry c <text>`
@@ -120,7 +132,7 @@ Shows the last time partner was online.
 marriage.list
 
 **Description**: <br>
-Displays the list of all couples in the database.
+Displays the list of online couples.
 
 **Arguments**: <br>
 `<page>` - Number of the page you want to see.
@@ -183,6 +195,7 @@ Toggles XP sharing.
 
 ----
 # Admin Commands
+**Permission**: `marriage.admin` (Without this none can be used.)
 These commands are intended to be used by admins.
 
 ----
